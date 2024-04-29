@@ -130,3 +130,4 @@ This comprehensive guide should serve as your foundation for integrating the TOM
 
 * [Automated Dependency Updates for Gradle](https://docs.renovatebot.com/modules/manager/gradle/)
 * [Automated Dependency Updates for Gradle Wrapper](https://docs.renovatebot.com/modules/manager/gradle-wrapper/)
+* [Automated Dependency Updates for Gradle documentation on github](https://github.com/renovatebot/renovate/blob/main/docs/usage/java.md)
