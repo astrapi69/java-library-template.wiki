@@ -123,3 +123,10 @@ dependencies {
 Gradle's Version Catalog and Bundles features represent a significant leap forward in dependency management, offering a clean, efficient, and robust framework for handling Java project dependencies. By embracing these tools, Java developers can significantly reduce build complexity and improve project maintainability.
 
 This comprehensive guide should serve as your foundation for integrating the TOML format into your Java projects, enabling a smoother, more streamlined development process.
+
+## Combinate with renovatebot
+
+# Related links 
+
+* [Automated Dependency Updates for Gradle](https://docs.renovatebot.com/modules/manager/gradle/)
+* [Automated Dependency Updates for Gradle Wrapper](https://docs.renovatebot.com/modules/manager/gradle-wrapper/)
