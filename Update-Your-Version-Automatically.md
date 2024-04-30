@@ -23,3 +23,9 @@ versionCatalogUpdate = { id = "nl.littlerobots.version-catalog-update", version.
 # Step 2: Apply the Plugin
 
 As next, you need to include the plugin in your build.gradle file. Add the following lines to the plugins block:
+
+```groovy
+plugins {
+    alias(libs.plugins.versionCatalogUpdate)
+}
+```
