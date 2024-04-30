@@ -29,3 +29,24 @@ plugins {
     alias(libs.plugins.versionCatalogUpdate)
 }
 ```
+## Using the Plugin
+
+To update the versions automatically, use:
+
+```shell
+./gradlew versionCatalogUpdate
+```
+This command will modify your **libs.versions.toml** file to use the latest versions of dependencies where updates are available.
+
+## Best Practices and Tips
+
+* **Backup Your TOML File**: Before running updates, ensure you have version control or backups of your TOML file to avoid accidental overwrites.
+* **Review Changes**: After updating dependency versions, review the changes to ensure they do not introduce breaking changes or conflicts in your project.
+* **Use a Gradle Wrapper**: This ensures that all team members use the same Gradle version, reducing inconsistencies.
+* **Continuous Integration**: Integrate this plugin into your CI/CD pipeline to automate dependency updates as part of your development process.
+
+## Conclusion
+
+Automating dependency updates in Gradle projects can save time and reduce the risk of errors. With the version-catalog-update-plugin, Java/Kotlin and Android developers can easily keep their projects up to date with the latest versions of libraries and frameworks, focusing more on development and less on maintenance. Stay tuned for further enhancements and tools that can streamline your development workflow!
+
+This guide complements the foundational knowledge provided in the previous article and continues to support Java/Kotlin and Android developers in efficient project management and maintenance. By integrating these tools, you can enhance the robustness and currency of your applications with minimal manual intervention.
