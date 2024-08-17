@@ -21,6 +21,9 @@ Check if the run configurations are added to git; if not, add them to git.
 
 In the `gradle.properties` file, alter or modify all properties to match your repository properties.
 
+
+For the documentation of all run configurations see [Idea-Run-Configurations](https://github.com/astrapi69/java-library-template/wiki/Idea-Run-Configurations)
+
 That it. 
 
 A detailed description is published [here](https://asterios-raptis.medium.com/new-github-template-repository-feature-ec09afe261b8)
